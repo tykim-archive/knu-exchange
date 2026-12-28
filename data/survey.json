@@ -357,7 +357,7 @@
    "language": "영어수업",
    "freedom": 2.5,
    "difficulty": "과제/발표/시험 비중이 커서 꽤 빡센 편이다",
-   "recommend": "Fundamentals of Financial Economics- 현금가치와 시간의 연관성을 알기쉽게 설명해주며 exercise문제들이 한국와서 금융자격증 취득에 도움될 문제 위주임"
+   "recommend": "Fundamentals of Financial Economics- 현금가치와 시간의 연관성을 알기쉽게 설명해주며exercise문제들이 한국와서 금융자격증 취득에 도움될 문제 위주임"
   },
   "school_life": {
    "programs": [
@@ -378,7 +378,7 @@
   "money": {
    "rent": "100만원~130만원",
    "living": "80만원~110만원",
-   "tip": "카페 줄이고 밥 사먹지 마시길, 식재료 마트 장보기 추천. 쇼핑하기 좋은 곳에 산다면 쇼핑비 출혈 심할수도!",
+   "tip": "카페 줄이고 밥 사먹지마시길, 식재료 마트 장보기 추천. 쇼핑하기 좋은 곳에 산다면 쇼핑비 출혈 심할수도!",
    "travel_countries": "11개국 이상",
    "travel_style": [
     "동기·친구·교환학생 메이트와 함께"
@@ -460,7 +460,7 @@
     "교환학생을 위한 별도 프로그램이나 지원이 거의 없는 편이다"
    ],
    "satisfaction": 1.0,
-   "comment": "버디가 잘 되어 있지 않아서 친구 사귀기 어려웠음.."
+   "comment": "버디가 잘 되어잇지 않아서 친구사귀기 어려웟음.."
   },
   "housing": {
    "method": "외부 숙소 직접 계약 (플랫/셰어하우스/원룸/부동산 등)",
@@ -468,7 +468,7 @@
    "access": "캠퍼스 내부 또는 도보 통학 가능 거리",
    "safety": 4.0,
    "satisfaction": 2.5,
-   "review": "나름 안전한 동네였고 지하철역이랑 버스 정류장이 집 앞이라서 편리했음"
+   "review": "나름 안전한 동네엿고 지하철역이랑 버스역이 집앞이라서 편리햇음"
   },
   "money": {
    "rent": "70만원~100만원",
@@ -481,7 +481,7 @@
    "travel_cost": "500만원 이상",
    "total": "1,500만원~2,000만원"
   },
-  "message": "교환학생을 고민하는 사람이 있다면 주저하지 않고 돈과 체력을 구비해서 꼭 다녀오길 추천드립니다! 돈을 정말 많이 썼지만 하나도 아깝지 않았고 많은 사람들을 만나고 많은 곳을 다니며 성장할 수 있었습니다!",
+  "message": "교환학생을 고민하는 사람이 있다면 주저하지 않고 돈과 체력을 구비해서 꼭 다녀오길 추천드립니다! 돈을 정말 많이썼지만 하나도 아깝지 않았고 많은 사람들을 만나고 많은곳을 다니며 성장할 수 있었습니다!",
   "program": "교환",
   "source": "survey",
   "consent_scope": "full"
@@ -536,49 +536,6 @@
   "program": "교환",
   "source": "survey",
   "consent_scope": "full"
- },
- {
-  "id": "6ed8d52e",
-  "school": "hamburg",
-  "university": "함부르크 대학교",
-  "university_en": "Universität Hamburg",
-  "country": "독일",
-  "city": "함부르크",
-  "term": "2024-1",
-  "dept_group": "사회계열",
-  "host_dept": "Socioeconomics",
-  "course": {
-   "language": "영어 수업",
-   "freedom": null,
-   "difficulty": null,
-   "recommend": null
-  },
-  "school_life": {
-   "programs": [],
-   "satisfaction": null,
-   "comment": "단과대 웰컴위크와 버디 프로그램 등 행사가 많아 적응이 쉬움. 같은 단과대에 한국인 학생도 6~7명. 수강정정 기간이 있고, 전공 인정 여부는 파견 전에 학과에 메일로 확인하는 것을 권함."
-  },
-  "housing": {
-   "method": null,
-   "location": "Hagenbeckstrasse",
-   "access": null,
-   "safety": null,
-   "satisfaction": null,
-   "review": "함부르크 기숙사청이 운영하는 기숙사로 배정은 랜덤이고 변경 불가. 1인 1실이지만 16명이 주방·거실을 공유하며 화장실은 여러 개. 가구가 깔끔하고 평일 청소가 있어 관리가 좋은 편. 세탁 3유로·건조 2유로, 남녀 분리 없음. 월 356유로이고 계약서 회신 기한이 짧아 메일 확인이 필수."
-  },
-  "money": {
-   "rent": "50만원~70만원",
-   "living": null,
-   "tip": "학기비(약 285유로)로 학기 교통권이 제공되어 대중교통 비용이 줄어듦. 함부르크 외식은 한국의 약 2배라 마트 장보기·요리로 식비 절약.",
-   "travel_countries": null,
-   "travel_style": [],
-   "travel_cost": null,
-   "total": null
-  },
-  "message": "날씨만 빼면 만족스럽고 도시 생활을 즐기고 싶은 사람에게 추천. 시내·근교 교통은 좋지만 독일 남부까지는 오래 걸리고 기차 지연이 잦음. 영어 회화는 꼭 준비하고, 교환학생 네트워크 행사로 다른 학교 학생도 만날 수 있음.",
-  "program": "교환",
-  "source": "report",
-  "consent_scope": "summary_only"
  },
  {
   "id": "67f4d319",
@@ -677,49 +634,6 @@
   "program": "교환",
   "source": "survey",
   "consent_scope": "full"
- },
- {
-  "id": "feb31911",
-  "school": "katowice",
-  "university": "카토비체 경제대학교",
-  "university_en": "University of Economics in Katowice",
-  "country": "폴란드",
-  "city": "카토비체",
-  "term": "2023-1",
-  "dept_group": "사회계열",
-  "host_dept": "Department of Business & Economics",
-  "course": {
-   "language": "영어 수업",
-   "freedom": null,
-   "difficulty": null,
-   "recommend": "기업들의 경쟁 전략을 사례로 다루는 수업은 기업 전략에 관심 있으면 추천. 일부 수업은 40분 안팎의 발표가 필수라 부담이 될 수 있음."
-  },
-  "school_life": {
-   "programs": [],
-   "satisfaction": null,
-   "comment": "영어 수업 중심이고 팀 과제와 발표가 많은 편. 수강정정 기간이 2주로 넉넉하며, 한국인·아시아 학생이 적어 외국인 친구들과 어울릴 기회가 많음."
-  },
-  "housing": {
-   "method": null,
-   "location": "Basecamp in Katowice (사설기숙사)",
-   "access": null,
-   "safety": null,
-   "satisfaction": null,
-   "review": "교내 기숙사가 없어 사설 기숙사를 구하는 구조. 1인 1실에 개인 화장실이 있고 주방·세탁실·게임룸·스터디룸은 공용. 월 약 44만원(막판 계약이라 저렴했고 정가는 58만원 안팎). 건물 안 편의점과 근처 마트로 생활이 편하고 시설 상태는 좋은 편."
-  },
-  "money": {
-   "rent": "50만원 이하",
-   "living": "50만원~80만원",
-   "tip": "초기에 식당·간식으로 식비가 많이 나감. 직접 요리하면 월 30만원 이내도 가능하고, 빵·도넛은 매우 저렴. 공항에서 학교까지 택시가 비쌀 때가 있어 평소 요금을 미리 확인.",
-   "travel_countries": null,
-   "travel_style": [],
-   "travel_cost": null,
-   "total": null
-  },
-  "message": "조용하고 아기자기한 도시이고 공항이 있어 체코·헝가리·독일 여행이 쉽고 저렴함. 생활비를 아끼고 여행을 많이 다니길 권함. 영어 회화를 더 준비해 오지 못한 것이 가장 아쉽다고 함.",
-  "program": "교환",
-  "source": "report",
-  "consent_scope": "summary_only"
  },
  {
   "id": "84493c6b",
@@ -870,49 +784,6 @@
   "consent_scope": "full"
  },
  {
-  "id": "fb72d3f6",
-  "school": "mendel",
-  "university": "브르노 멘델 대학교",
-  "university_en": "Mendel University in Brno",
-  "country": "체코",
-  "city": "브르노",
-  "term": "2024-1",
-  "dept_group": "사회계열",
-  "host_dept": "Faculty of Business & \nEconomics",
-  "course": {
-   "language": "영어수업",
-   "freedom": null,
-   "difficulty": null,
-   "recommend": null
-  },
-  "school_life": {
-   "programs": [],
-   "satisfaction": null,
-   "comment": "신청서의 러닝 어그리먼트에 관심 과목을 여러 개 넣어 두고 도착 후 수강정정하는 방식. 타과 전공 과목도 신청 가능. 오리엔테이션이 약 1주간 진행됨."
-  },
-  "housing": {
-   "method": "파견교 기숙사 신청",
-   "location": "JAK Block D",
-   "access": null,
-   "safety": null,
-   "satisfaction": null,
-   "review": "3인 1실로 개인 책상·침대·수납장이 있고 화장실은 방 안, 주방은 방 안에서 3명이 공유. 공용 세탁실이 기숙사에서 걸어서 1분 거리. 시설 상태는 보통이며 방학 중에도 개방. 월 약 24만원. 건물 내 정수기는 한국 카드로 구독이 안 돼 현지 계좌나 레볼루트가 필요함."
-  },
-  "money": {
-   "rent": "50만원 이하",
-   "living": "80만원~110만원",
-   "tip": "외식 물가는 한국과 비슷하고 마트는 저렴. 식비 월 약 28만원, 유심(보다폰 무제한) 월 약 3만원, 웰컴위크와 ISIC 카드 약 15만 5천원. 세탁·건조 앱 요금이 비싸 속옷·양말은 넉넉히 챙길 것.",
-   "travel_countries": null,
-   "travel_style": [],
-   "travel_cost": null,
-   "total": null
-  },
-  "message": "영어 회화를 충분히 준비하면 외국인 친구와 친해지기 쉬움. 트래블월렛과 트래블로그 카드를 둘 다 준비하길 권함. 전기장판, 샤워기·세면대 필터, 방충망, 도난방지 고리 등을 챙기면 좋고, 날씨가 빨리 따뜻해져 여름옷도 일부 필요하며 바지는 길이가 맞지 않을 수 있음.",
-  "program": "교환",
-  "source": "report",
-  "consent_scope": "summary_only"
- },
- {
   "id": "50245f7a",
   "school": "niagara",
   "university": "나이아가라 대학교",
@@ -1059,49 +930,6 @@
   "program": "교환",
   "source": "survey",
   "consent_scope": "full"
- },
- {
-  "id": "4540b090",
-  "school": "pecs",
-  "university": "페치 대학교",
-  "university_en": "University of Pécs",
-  "country": "헝가리",
-  "city": "페치",
-  "term": "2023-1",
-  "dept_group": "사회계열",
-  "host_dept": "Faculty of Business & Economics",
-  "course": {
-   "language": "영어 수업",
-   "freedom": null,
-   "difficulty": null,
-   "recommend": null
-  },
-  "school_life": {
-   "programs": [],
-   "satisfaction": null,
-   "comment": "과목마다 팀 과제가 있고 개강 후 2주간 수강정정이 가능. 오리엔테이션은 온라인으로 진행되며 학생증 발급 절차가 번거로운 편."
-  },
-  "housing": {
-   "method": "파견교 기숙사 신청",
-   "location": "PTE Szántó Kollégium (산토 기숙사)",
-   "access": null,
-   "safety": null,
-   "satisfaction": null,
-   "review": "기숙사 2인 1실이며 방 두 개가 화장실·샤워실·주방을 4명이 함께 씀. 주방용품이 없어 직접 구입해야 하고 세탁기 상태가 나쁨. 0층은 바퀴벌레가 자주 나오고 청소는 간단한 수준이라 직접 해야 함."
-  },
-  "money": {
-   "rent": "50만원 이하",
-   "living": null,
-   "tip": "마트 장보기는 저렴하지만 외식은 한국과 비슷하거나 비쌈. 현지 주방·자취용품이 비싸 한국에서 챙겨 오면 이득. 학생 교통 월권이 저렴하나 학생증이 있어야 함.",
-   "travel_countries": null,
-   "travel_style": [],
-   "travel_cost": null,
-   "total": null
-  },
-  "message": "영어가 부족하면 수업 이해와 친구 사귀기에서 답답함을 크게 느끼므로 영어 공부를 충분히 하고 오길 강하게 권함. 아시안마트에서 한식 재료를 구할 수 있음.",
-  "program": "교환",
-  "source": "report",
-  "consent_scope": "summary_only"
  },
  {
   "id": "00c82271",
